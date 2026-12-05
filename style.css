@@ -1845,7 +1845,7 @@ width: 50%;
   .footer-links a,
   .legal-links a { font-size: 14px; }
 }
-[10:55 pm, 05/12/2026] Instinct: @media (max-width: 767px){
+@media (max-width: 767px){
 
   /* 1. stop the page from scrolling sideways */
   html,
@@ -1871,8 +1871,125 @@ width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
-  .sec…
-[10:55 pm, 05/12/2026] Instinct: /* 8. services: one card per row, same proportions as the reference */
+  .section-header{
+    width: 100%;
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  /* 3. section spacing (reference rhythm) */
+  .about{ padding: 80px 0 60px; }
+  .js{ padding: 80px 0; }
+  .car{ padding: 80px 0; }
+  .users{ padding: 80px 0; }
+  .red{ padding: 70px 0; }
+  .why-choose{ padding: 80px 0; }
+  .faq-section{ padding: 80px 0; }
+  .footer{ padding-top: 70px; }
+
+  /* 4. hero: fixed 700px like the reference, content centered */
+  .hero{
+    height: auto;
+    min-height: 700px;
+    padding: 110px 0 70px;
+    align-items: center;
+  }
+  .hero-content{
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 22px;
+  }
+  .hero-left{ width: 100%; }
+  .hero-left .subtitle{
+    font-size: 12px;
+    letter-spacing: 7px;
+    width: auto;
+    max-width: 100%;
+    margin-bottom: 14px;
+  }
+  .hero-left h1{
+    font-size: 36px;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    font-weight: 500;
+  }
+  .hero-right{
+    width: 100%;
+    margin-bottom: 0;
+  }
+  .hero-right p{
+    font-size: 16px;
+    line-height: 1.75;
+    color: #c9c9c9;
+  }
+
+  /* 5. section headings: 36px like the reference */
+  .js > span,
+  .about .conte .parg .s,
+  .section-header .subtitle,
+  .faq-eyebrow{
+    font-size: 12px;
+    letter-spacing: 8px;
+    width: auto;
+    max-width: 100%;
+  }
+  .js > h2,
+  .about .conte .parg .top,
+  .car .conteiner div .top,
+  .section-header h1,
+  .faq-title,
+  .instagram-header .handle{
+    font-size: 36px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    font-weight: 500;
+    max-width: 100%;
+  }
+  .js > p{
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  /* 6. body copy: 16px / 28px */
+  .about .conte .parg .bottom,
+  .car .conteiner div .bottom,
+  .users .conteiner p,
+  .card p,
+  .faq-answer p,
+  .footer-col p,
+  .brand-desc,
+  .contact-item p,
+  .section-header p{
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .about .conte .parg .btn{ font-size: 16px; }
+
+  /* 7. about: two images side by side, full width row */
+  .about .conte .img{
+    width: 100%;
+    gap: 12px;
+  }
+  .about .conte .img img{
+    width: calc((100% - 12px) / 2);
+  }
+  .about .conte .parg{
+    width: 100%;
+    gap: 18px;
+  }
+  .rating{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    width: 100%;
+    padding: 40px 15px 0;
+    transform: none;
+  }
+  .rating div{ padding: 0; }
+  .rating div b{ font-size: 26px; }
+  /* 8. services: one card per row, same proportions as the reference */
   .js .conteiner{
     gap: 24px;
   }
@@ -2000,173 +2117,7 @@ width: 50%;
   }
   .js > p{ opacity: 0.7 !important; }
 }
-@media (max-width: 1024px){
-  .faq-eyebrow{
-    font-size: 10px;
-    letter-spacing: 3px;
-    width: auto;
-    max-width: 100%;
-  }
-  
-  .back{
-    background-attachment: scroll;
-    padding: 40px 0;
-  }
-}
-@media (max-width: 400px) {
-  .why-choose{
-    width: 100%;
-  }
-  .why-choose .section-header{
-    width: 95%;
-  }
-  .why-choose .section-header .span{
-    width: 100%;
-  }
-}
-  .js .conteiner{
-    gap: 24px;
-  }
-  .js .conteiner .cards{
-    width: 100%;
-    aspect-ratio: 1 / 1.1;
-  }
-  .js .conteiner .cards .card b{ font-size: 30px; padding: 16px; }
-  .js .conteiner .cards .card > h3{
-    font-size: 20px;
-    padding-bottom: 18px;
-  }
-  .js .conteiner .cards .hover p{ font-size: 15px; }
 
-  /* 9. before / after */
-  .car .conteiner{ gap: 26px; }
-  .back{
-    height: 240px;
-    padding: 0;
-    background-attachment: scroll;
-  }
-  .before-after{
-    width: 100%;
-    height: 360px;
-  }
-
-  /* 10. testimonials: full width cards */
-  .users .conteiner{
-    flex-direction: column;
-    gap: 20px;
-  }
-  .users .conteiner .all{
-    width: 100%;
-    padding: 26px 22px;
-  }
-
-  /* 11. red call-to-action band */
-  .red .conteiner{
-    gap: 22px;
-  }
-  .red h2{
-    font-size: 32px;
-    line-height: 1.1;
-    font-weight: 500;
-  }
-
-  /* 12. why choose: one card per row */
-  .c-card{
-    flex-direction: column;
-    gap: 24px;
-  }
-  .card{
-    width: 100%;
-    padding: 32px 26px;
-  }
-  .card h3{ font-size: 20px; }
-  .section-header{ gap: 18px; }
-
-  /* 13. FAQ */
-  .faq-container{
-    flex-direction: column;
-    gap: 36px;
-  }
-  .faq-header{ width: 100%; gap: 18px; }
-  .faq-eyebrow{
-    padding: 10px 0;
-    letter-spacing: 6px;
-  }
-  .faq-question{
-    font-size: 16px;
-    padding: 18px 0;
-  }
-  .faq-answer p{
-    padding-right: 0;
-    padding-top: 16px;
-    padding-bottom: 18px;
-  }
-
-  /* 14. instagram: one full-width photo per row like the reference */
-  .instagram-header{
-    padding: 70px 15px 40px;
-    gap: 18px;
-  }
-  .instagram-grid{ flex-wrap: wrap; }
-  .insta-item{ width: 100%; }
-
-  /* 15. footer */
-  .footer-container{
-    flex-wrap: wrap;
-    gap: 36px;
-  }
-  .footer-col{ width: 100%; }
-  .footer-title{
-    font-size: 18px;
-    padding-right: 0;
-  }
-  .footer-links a,
-  .legal-links a{ font-size: 16px; }
-  .footer-bottom-inner{
-    flex-direction: column;
-    gap: 12px;
-    text-align: center;
-  }
-
-  /* 16. brand logos strip */
-  .js .box{ gap: 16px; }
-  .js .box div{ width: calc((100% - 32px) / 3); }
-
-/* ============================================================
-   Safety net: if a browser does not support scroll-driven
-   animations (animation-timeline), keep the content visible
-   ============================================================ */
-@supports not (animation-timeline: view()) {
-  .about .conte .img img,
-  .about .conte .parg,
-  .rating,
-  .js > span,
-  .js > h2,
-  .js .conteiner,
-  .users .conteiner,
-  .card p{
-    transform: none !important;
-    opacity: 1 !important;
-  }
-  .js > p{ opacity: 0.7 !important; }}
-  @media (max-width: 767px){
-  nav .cont,
-  .hero-content,
-  .about .conte,
-  .car .conteiner,
-  .users .conteiner,
-  .red .conteiner,
-  .c-card,
-  .faq-container,
-  .js .conteiner,
-  .js .box,
-  .footer-container,
-  .footer-bottom-inner,
-  .section-header{
-    padding-left: 0;
-    padding-right: 0;
-  }
-}
 @media (max-width: 767px){
   .about .rating{
     display: grid;
